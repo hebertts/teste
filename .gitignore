@@ -1,0 +1,68 @@
+# Dependências
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Builds Android/iOS
+android/
+ios/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de ambiente
+.env
+.env.*
+!.env.example
+
+# Cache
+.cache/
+.expo-shared/
+
+# TypeScript
+*.tsbuildinfo
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# JetBrains
+.idea/
+
+# Coverage
+coverage/
+
+# Arquivos temporários
+tmp/
+temp/
+
+# Metro Bundler
+.metro-health-check*
+
+# Expo Types
+expo-env.d.ts
+
+# Arquivos de certificado
+*.p12
+*.jks
+*.keystore
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# Arquivos locais
+*.local
